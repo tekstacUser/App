@@ -13,7 +13,7 @@ public class App {
         SnsClient snsClient = SnsClient.builder().region(region).build();
 
         // 2. SNS Topic ARN
-        String topicArn = "arn:aws:sns:ap-south-1:272337084608:UserSignUpTopic";
+        String topicArn = "arn:aws:sns:<REGION>:<ACCOUNT_ID>:<SNS_TOPIC_NAME>";
 
         // 3. Message to publish
         String message = "New user signed up! UserID: 101";
@@ -35,4 +35,5 @@ public class App {
         }
     }
 }
+
 
